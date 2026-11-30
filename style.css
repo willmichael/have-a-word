@@ -1,0 +1,20 @@
+:root { --paper: #F6F2EA; --ink: #1F1D1A; --ink2: #6A645A; --rule: rgba(31,29,26,.16); --accent: #C23B22; }
+@media (prefers-color-scheme: dark) {
+  :root { --paper: #1A1917; --ink: #ECE6D8; --ink2: #A8A193; --rule: rgba(236,230,216,.18); --accent: #E8664C; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+main { max-width: 640px; margin: 0 auto; padding: 48px 20px 64px; }
+.mark { font: 500 34px/1 "New York", ui-serif, Georgia, serif; margin: 0 0 4px; }
+.mark span { color: var(--accent); }
+h1 { font: 400 30px/1.2 "New York", ui-serif, Georgia, serif; margin: 28px 0 6px; }
+h2 { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink2); margin: 32px 0 8px; padding-bottom: 6px; border-bottom: 1px solid var(--rule); }
+p, li { margin: 0 0 12px; }
+ul { padding-left: 20px; }
+a { color: var(--accent); }
+.meta { color: var(--ink2); font-size: 14px; }
+footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--rule); color: var(--ink2); font-size: 14px; }
+.links { font-size: 14px; }
+.notice { font-size: 13px; color: var(--ink2); border-left: 2px solid var(--rule); padding-left: 12px; margin: 0 0 16px; }
+.notice p { margin: 0 0 8px; }
